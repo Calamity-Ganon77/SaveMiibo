@@ -1,11 +1,15 @@
 # SaveMiibo
 
-SaveMiibo is a tool that allows you to transfer [modded save files](https://github.com/alula/switch-artemis-launcher) onto a Switch 2 console offline, without needing a modded Switch 1 or an internet connection.
+**SaveMiibo** is an amiibo reflashing utility that bridges your PC and your NFC tags using your Android phone as a wireless link. Instead of purchasing dedicated desktop NFC hardware, the companion APK turns your phone into a relay—allowing you to manage files on your computer and transfer them directly to your amiibo tags seamlessly.
 
-This also includes the functionality to unblock *Civilization VII* / *SmileBASIC* if you connected to the internet after Nintendo blocked the games, although this is currently only theoretical as it has not been tested yet.
+### How It Works
 
-> **Note:** This project is currently a Proof of Concept and is not yet publicly available.
+* **PC-to-Phone Relay:** Select and send compatible amiibo binary files directly from your computer to your Android device.
+* **Phone-to-Tag Flashing:** The companion APK receives the data and writes it straight to the amiibo using your phone's built-in NFC reader.
+* **No Extra Hardware:** Eliminates the need for specialized USB readers, keeping your setup lightweight and cost-effective.
 
-## Upcoming Release
-An Amiibo editor (https://github.com/Calamity-Ganon77/SaveMiibo/tree/main/SaveMiibo-ver0.0.1) *(this does not include the exploit or the necessary files to install the save onto the console)*.
-**********explit-later this month************
+### Getting Started
+
+1. Install the **SaveMiibo APK** on an NFC-enabled Android device.
+2. Launch the companion client on your PC and connect it to your phone.
+3. Choose your file on the PC, then hold your amiibo against the back of your phone to complete the transfer.
